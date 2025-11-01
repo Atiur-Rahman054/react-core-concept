@@ -1,0 +1,15 @@
+.cart-container{
+    display: flex;
+    gap: 20px;
+}
+.cart-container img{
+    width: 100px;
+}
+.button{
+    padding: 2px 5px;
+    background: transparent;
+    border: 1px solid gray;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
